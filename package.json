@@ -1,0 +1,16 @@
+{
+  "name": "design-patterns-ptbr",
+  "version": "1.0.0",
+  "description": "4 Design Patterns em Português",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "singleton": "node singleton.js",
+    "strategy": "node strategy.js",
+    "observer": "node observer.js",
+    "decorator": "node decorator.js"
+  },
+  "keywords": ["design-patterns", "singleton", "strategy", "observer", "decorator"],
+  "author": "",
+  "license": "MIT"
+}
